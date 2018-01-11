@@ -18,30 +18,29 @@ Based on recorded observations of animals with their possible abnormalities (suc
 
 # High level vision
 
-We believe that to broaden the use of the SISS-Geo system and spread the importance of the relationship biodiversity and health, new solutions to improve the involvement of the collaborators are necessary, specially:
+To broaden the use of the SISS-Geo system and spread the importance of the relationship biodiversity and health, new solutions to improve the involvement of the collaborators are necessary, specially:
+
 * Recognizing: records with high image quality;  records of endangered species; records of epizootics (dead or abnormal animals), records in remote areas where fauna data are scarce, and the hierarchical combination of these criteria, and others records that have helped in disease prevention actions. 
 
 * Just as important is a new space of communication between collaborators.
 
  More about the SISS-Geo system can be seen [here](http://morcego.siss.lncc.br:8080/index.xhtml)  
 
-# Desirable Features
+# Desired Features
 
 * Automatic image classification
 * Communication between community members
 
 # Additional features
 
-* Offline 
+* Offline data collection
 
 
 # Key modules or components expected
-* Mobile version (Android, iOS)
-* Open Data Application Programming Interface (API)
-
+* Mobile version (Android and iOS)
 
 # Other requirements
-* Languages included for the interface. Bhutanese and English
+* Languages included for the interface. Portuguese and English
 * Accessibility
-* Documentation.
+* Documentation
 
