@@ -1,5 +1,5 @@
 # #WildlifeHealthTracker
-Monitoring human and animal tropical diseases with this citizen mobile app for data-collection.
+Monitoring human and animal tropical diseases with mobile apps for data-collection.
 
 **A collaborative project of [Unite Ideas](https://ideas.unite.un.org) for the Fundação Oswaldo Cruz (Fiocruz) of the Ministry of Health, Brazil.** 
 
@@ -13,7 +13,7 @@ Environmental changes may cause serious impacts on biodiversity, with major repe
 The Information Center on Wildlife Health (CISS) of the Oswaldo Cruz Foundation (FIOCRUZ) in Brazil is a virtual place for continuous, dedicated development of the theme of wildlife and human health, aimed at consolidating knowledge, action, and policies that can jointly strengthen the conservation of Brazilian biodiversity and improve human health as well as all forms of good practices for sustainable development.
 
 SISS-Geo is a platform developed collaboratively by CISS and the Brazilian National Laboratory for Scientific Computing (LNCC) for recording field observations of animals through mobile communication, which are then processed and analyzed.
-From common citizens to specialists, anyone can participate in this monitoring effort – tourists, farmers, ecotourism guides, birdwatchers, contractors, and technicians and specialists in health, environment, and livestock. 
+From common individuals to specialists, anyone can participate in this monitoring effort – tourists, farmers, ecotourism guides, birdwatchers, contractors, and technicians and specialists in health, environment, and livestock. 
 Based on recorded observations of animals with their possible abnormalities (such as wounds or unusual behavior) and characteristics of the environment in which the observations were made, SISS-Geo generates alerts on incidents in the wild fauna. These alerts are investigated by the proper sectors, with the support of the Wildlife Health Laboratory Network and specialists, to confirm or rule out the pathogens potentially associated with the alert. This informa tion is made available to decision-makers and society, and provides the basis for developing prediction models. The ultimate goal is to allow for acting before the diseases affect humans and other animals.
 
 # High level vision
