@@ -1,4 +1,4 @@
-# #WildlifeHealthTracker
+# #WildlifeHealthMonitor
 Monitoring human and animal tropical diseases with mobile apps for data-collection.
 
 **A collaborative project of [Unite Ideas](https://ideas.unite.un.org) for the Fundação Oswaldo Cruz (Fiocruz) of the Ministry of Health, Brazil.** 
