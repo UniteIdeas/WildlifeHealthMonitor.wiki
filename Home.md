@@ -44,3 +44,95 @@ To broaden the use of the SISS-Geo system and spread the importance of the relat
 * Accessibility
 * Documentation
 
+
+# Data Access
+**Structure required to access SISS-Geo data:**
+
+```Pearl
+ParametroJson : {
+//object header
+cabecalho : { Cabecalho },
+login : { Login },
+//id register
+idRegistro : { Long },
+//id from photo
+idFoto : { Long }
+}
+
+Cabecalho : {
+//App version
+versaoAplicativo : { String },
+//Details of cellphone (Android or iOS)
+detalhesCelular : { String },
+//code from user session
+codigoSessao : { String },
+//id from user
+idColaborador : { Long}
+}
+
+Login : {
+//user, login
+String usuario;
+//password
+String senha;
+//code if forgot password or oldest password if want to change
+String codigo;
+}
+
+RegistroGlobal : {
+//Id register
+idRegistro : { Long },
+//location in sirgas 2000
+latitude : { Double },
+longitude : { Double },
+//some information from name of animal
+//the register can be more than one animal, so this field
+bring all in a String
+informacaoAnimal : { String },
+//data format dd/MM/yyyy
+data : { String },//number foto in a register
+qtdFoto : { Integer }
+}
+
+Foto : {
+//id from Photo
+id : { Long };
+//photo
+foto : { byte[] };
+}
+```
+
+**Services - All services received ParametroJson how parameter and all services are POST**
+
+* http://sissgeo-dev.fiocruz.br:8080/json/buscarRegistrosMapa
+
+It's required: parametroJson -> cabecalho
+
+```
+if is correct
+  return List<RegistroGlobal>
+eles
+  return status code 444 and message error(in Portuguese) [Server error]
+```
+
+* http://sissgeo-dev.fiocruz.br:8080/json/buscarThumbnailsRegistro
+
+It's required: parametroJson -> idRegistro and cabecalho
+
+```
+if is correct
+  return List<Foto> //all photo will be thumbnails
+else
+  return status code 444 and message error(in Portuguese) [Server error]
+```
+
+* http://sissgeo-dev.fiocruz.br:8080/json/buscarFoto
+
+It's required: parametroJson -> idFoto and cabecalho
+
+```
+if is correct
+  return Foto //original photo
+else
+  return status code 444 and message error(in Portuguese) [Server error]
+```
